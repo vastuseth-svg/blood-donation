@@ -142,7 +142,7 @@ export default function BloodCellsAnimation({ density = "medium" }: BloodCellsAn
       const saturation = 75 + tVal * 10;
       const lightOuter = 50 - tVal * 10;
       const lightInner = 40 - tVal * 15;
-      const opacityScale = 0.55 + tVal * 0.15; // increased visibility alpha multiplier
+      const opacityScale = 0.28 + tVal * 0.42; // decreased light mode opacity, keeping dark mode at 0.70
       const centerDarkness = 85 - tVal * 70;
 
       const isNearCTA = mouse.x > 40 && mouse.x < 500 && mouse.y > 200 && mouse.y < 450;
