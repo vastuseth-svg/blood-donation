@@ -47,7 +47,7 @@ export default function RootLayout({
           }}
         />
       </head>
-      <body className="min-h-full bg-background text-foreground font-sans flex flex-col transition-colors duration-200">
+      <body className="min-h-screen bg-background text-foreground font-sans flex flex-col transition-colors duration-200">
         <ThemeProvider>
           <LayoutWrapper>
             {children}

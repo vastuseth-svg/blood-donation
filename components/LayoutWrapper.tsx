@@ -10,7 +10,7 @@ export default function LayoutWrapper({ children }: { children: React.ReactNode 
   const isDashboard = /^\/(donor|hospital|staff|medical|admin)($|\/)/.test(pathname);
 
   return (
-    <div className="min-h-full flex flex-col transition-colors duration-200 relative">
+    <div className="min-h-screen flex flex-col transition-colors duration-200 relative">
       <BloodCellsAnimation density="medium" />
       <div className={`flex-grow flex ${isDashboard ? "flex-col md:flex-row" : "flex-col"} relative z-10`}>
         <Navbar />
